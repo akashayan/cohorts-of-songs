@@ -1,0 +1,8 @@
+.claude/
+.idea/
+.ipynb_checkpoints/
+memory/
+venv/
+.DS_Store
+__pycache__/
+*.pyc
